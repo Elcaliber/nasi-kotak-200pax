@@ -74,7 +74,7 @@ footer a{color:var(--navy)}
 <header>
   <div class="kicker">BIGIANT · KONSUMSI ACARA</div>
   <h1>Pilihan Nasi Kotak<br>untuk 200 Orang</h1>
-  <p>7 vendor yang bisa antar ke Jakarta Barat: 3 katering besar yang sudah lama jalan, dan 4 vendor menengah. Lengkap dengan foto, paket, harga, nomor WA, lokasi di Google Maps, dan menu PDF. <a href="pdf/menu-semua-vendor.pdf" target="_blank" style="color:#F2B705;font-weight:600">📄 Unduh semua menu (PDF)</a></p>
+  <p>7 vendor yang bisa antar ke Jakarta Barat: 3 katering besar yang sudah lama jalan, dan 4 vendor menengah. Lengkap dengan foto, paket, harga, nomor WA, lokasi di Google Maps, dan link ke halaman menu resmi tiap vendor.</p>
 </header>
 
 <div class="wrap">
@@ -132,7 +132,7 @@ function render(f){
         <div class="info"><h3>${v.name}</h3>
         <div class="meta"><b>Alamat:</b> ${v.addr}<br><b>Kontak:</b> ${v.contact}${v.ig?` · IG @${v.ig}`:""}</div>
         <div class="chips">${v.chips.map((c,i)=>`<span class="chip ${i===0&&v.tier==="besar"?"g":""}">${c}</span>`).join("")}</div>
-        <div class="links"><a class="wa" href="https://wa.me/${v.wa}" target="_blank" rel="noopener">💬 WA 0${v.wa.slice(2)}</a>${v.tel?`<a href="tel:${v.tel}">📞 ${v.tel.replace(/^021/,"021-")}</a>`:""}<a class="maps" href="${v.maps}" target="_blank" rel="noopener">📍 Google Maps</a><a class="pdf" href="pdf/menu-${v.id}.pdf" target="_blank" rel="noopener">📄 Menu PDF</a><a href="${v.web}" target="_blank" rel="noopener">Situs / menu</a>${v.ig?`<a href="https://www.instagram.com/${v.ig}/" target="_blank" rel="noopener">Instagram</a>`:""}</div>
+        <div class="links"><a class="wa" href="https://wa.me/${v.wa}" target="_blank" rel="noopener">💬 WA 0${v.wa.slice(2)}</a>${v.tel?`<a href="tel:${v.tel}">📞 ${v.tel.replace(/^021/,"021-")}</a>`:""}<a class="maps" href="${v.maps}" target="_blank" rel="noopener">📍 Google Maps</a><a class="pdf" href="${v.menu}" target="_blank" rel="noopener">📄 Menu resmi vendor</a>${v.ig?`<a href="https://www.instagram.com/${v.ig}/" target="_blank" rel="noopener">Instagram</a>`:""}</div>
         <div class="pk">${pks.map(p=>`<div class="p" data-v="${v.id}" data-p="${p[0]}"><div class="n">${p[0]}${p[3]?'<span class="bs">PALING LAKU</span>':""}</div><div class="pr">${rp(p[1])}<span style="font-size:11px;font-weight:500;color:var(--mut)">/box</span></div><div class="d">${p[2]}</div><div class="t">${rp(p[1]*qty())} / ${qty()} box</div></div>`).join("")}</div>
         <div class="note">${v.note}</div></div>`;
       list.appendChild(el);

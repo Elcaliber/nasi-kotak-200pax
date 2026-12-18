@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pilihan Nasi Kotak 200 Pax · BIGIANT</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0C4199;--navy-d:#082d6b;--gold:#F2B705;--ok:#1a8f4c;--bg:#f3f5f9;--ink:#14213d;--mut:#5a6680}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Poppins,system-ui,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:130px}
+header{background:linear-gradient(135deg,var(--navy-d),var(--navy));color:#fff;padding:36px 20px 46px;text-align:center}
+.kicker{letter-spacing:.2em;font-size:12px;font-weight:600;color:var(--gold)}
+header h1{font-size:clamp(24px,5vw,38px);font-weight:800;line-height:1.15;margin:6px 0 10px}
+header p{max-width:640px;margin:0 auto;font-size:14px;opacity:.92;line-height:1.6}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.how{margin-top:-24px;background:#fff;border-radius:14px;padding:14px 18px;box-shadow:0 6px 20px rgba(12,65,153,.08);font-size:13.5px;line-height:1.65}
+.how b{color:var(--navy)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 6px}
+.filters button{font-family:inherit;font-size:13px;font-weight:600;border:2px solid var(--navy);color:var(--navy);background:#fff;border-radius:20px;padding:7px 14px;cursor:pointer}
+.filters button.on{background:var(--navy);color:#fff}
+h2{font-size:19px;font-weight:800;color:var(--navy-d);margin:26px 0 4px}
+.sub{font-size:13px;color:var(--mut);margin-bottom:14px}
+.v{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.06);margin-bottom:22px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:3px solid transparent}
+.v.sel{border-color:var(--ok)}
+@media(max-width:820px){.v{grid-template-columns:1fr}}
+.gal{background:#dde3ee;display:flex;flex-direction:column}
+.main{position:relative;aspect-ratio:4/3;cursor:zoom-in}
+.main img{width:100%;height:100%;object-fit:cover;display:block}
+.thumbs{display:flex;gap:6px;padding:8px}
+.thumbs img{width:64px;height:48px;object-fit:cover;border-radius:6px;cursor:pointer;opacity:.6;border:2px solid transparent}
+.thumbs img.on{opacity:1;border-color:var(--navy)}
+.badge{position:absolute;top:12px;left:12px;background:var(--navy);color:#fff;font-weight:700;font-size:12px;padding:5px 11px;border-radius:20px}
+.cap{font-size:11px;color:var(--mut);padding:0 10px 10px}
+.info{padding:18px 20px 20px;display:flex;flex-direction:column;gap:12px}
+.info h3{font-size:20px;font-weight:800;color:var(--navy-d);line-height:1.2}
+.meta{font-size:12.5px;color:var(--mut);line-height:1.6}
+.meta b{color:var(--ink);font-weight:600}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font-size:11.5px;font-weight:600;background:#eef2fa;color:var(--navy);padding:4px 10px;border-radius:20px}
+.chip.g{background:#fff4cf;color:#7a5a00}
+.links{display:flex;gap:8px;flex-wrap:wrap}
+.links a{font-size:13px;font-weight:600;text-decoration:none;padding:8px 13px;border-radius:10px;border:2px solid var(--navy);color:var(--navy)}
+.links a.maps{background:var(--navy);color:#fff}
+.pk{display:flex;flex-direction:column;gap:8px}
+.p{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;border:2px solid #e3e8f2;border-radius:12px;padding:10px 12px;cursor:pointer;transition:border-color .12s,background .12s}
+.p:hover{border-color:#b9c6e2}
+.p.sel{border-color:var(--ok);background:#effaf3}
+.p .n{font-weight:700;font-size:14px}
+.p .n .bs{display:inline-block;margin-left:6px;font-size:10.5px;background:var(--gold);color:var(--navy-d);padding:2px 8px;border-radius:12px;vertical-align:2px}
+.p .pr{text-align:right;font-weight:800;color:var(--navy);font-size:15px;white-space:nowrap}
+.p .d{font-size:12px;color:var(--mut);line-height:1.45}
+.p .t{text-align:right;font-size:11.5px;color:var(--mut);white-space:nowrap}
+.p.sel .t{color:var(--ok);font-weight:600}
+.note{font-size:12px;background:#f6f8fc;border-left:3px solid var(--gold);padding:8px 10px;border-radius:6px;color:#4a5570;line-height:1.5}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;box-shadow:0 -6px 24px rgba(0,0,0,.1);padding:12px 16px;z-index:5}
+.bar .in{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pick{font-size:13.5px;flex:1;min-width:220px;line-height:1.45}
+.pick b{color:var(--ok)}
+.bar input{font-family:inherit;font-size:13px;border:1px solid #d5dbe7;border-radius:8px;padding:10px;width:90px}
+.bar button{font-family:inherit;font-weight:600;font-size:14px;border:0;border-radius:10px;padding:12px 16px;cursor:pointer}
+.wa{background:#25D366;color:#fff}.cp{background:var(--navy);color:#fff}
+.lb{position:fixed;inset:0;background:rgba(5,15,35,.92);display:none;align-items:center;justify-content:center;z-index:9;cursor:zoom-out;padding:16px}
+.lb img{max-width:100%;max-height:100%;border-radius:10px}.lb.on{display:flex}
+footer{font-size:11.5px;color:var(--mut);line-height:1.7;margin-top:30px}
+footer a{color:var(--navy)}
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">BIGIANT · KONSUMSI ACARA</div>
+  <h1>Pilihan Nasi Kotak<br>untuk 200 Orang</h1>
+  <p>7 vendor yang bisa antar ke Jakarta Barat: 3 katering besar yang sudah lama jalan, dan 4 vendor menengah. Lengkap dengan foto, paket, harga, dan lokasi di Google Maps.</p>
+</header>
+
+<div class="wrap">
+  <div class="how"><b>Cara pilih:</b> klik paket yang paling cocok (boleh ganti kapan saja). Estimasi total untuk 200 box langsung muncul di bawah. Lalu tekan <b>Kirim via WA</b> atau <b>Salin</b> dan kirim balik ke kami. Harga diambil dari situs/listing resmi tiap vendor per 18 Des 2026, dan akan kami konfirmasi ulang ke vendor sebelum order.</div>
+
+  <div class="filters" id="filters">
+    <button data-f="all" class="on">Semua</button>
+    <button data-f="besar">Vendor besar</button>
+    <button data-f="sedang">Vendor menengah</button>
+    <button data-f="hemat">Di bawah Rp35rb</button>
+  </div>
+
+  <div id="list"></div>
+
+  <footer>
+    <b>Catatan:</b> harga per box dari situs atau listing vendor; ongkir, pajak, dan minuman bisa berbeda per vendor. Label "Paling Laku" hanya dipasang kalau vendornya sendiri yang memberi label. Foto dari situs masing-masing vendor.<br>
+    <b>Sumber:</b>
+    <a href="https://www.nyhendrawan.com/" target="_blank" rel="noopener">nyhendrawan.com</a> ·
+    <a href="https://www.primasaricatering.co.id/catering-nasi-box-daerah-jakarta-barat/" target="_blank" rel="noopener">primasaricatering.co.id</a> ·
+    <a href="https://www.dpawoncatering.com/catering-jakarta-barat/" target="_blank" rel="noopener">dpawoncatering.com</a> ·
+    <a href="https://nasibox.bebekdower.com/nasi-kotak-jakarta-barat.html" target="_blank" rel="noopener">nasibox.bebekdower.com</a> ·
+    <a href="https://nusaloca.com/" target="_blank" rel="noopener">nusaloca.com</a> ·
+    <a href="https://www.pumasera.com/content/restaurant/detail/nusaloca-catering" target="_blank" rel="noopener">pumasera (harga Nusaloca)</a> ·
+    <a href="https://www.threads.com/@yulitawildha/post/DVapwbyEr-Z/rekomendasi-catering-nusaloca-kak-start-from-k-ajaa-ga-cuma-nasi-kotak-ada" target="_blank" rel="noopener">Threads</a> ·
+    <a href="https://thymediner.id/menus-catering/" target="_blank" rel="noopener">thymediner.id</a> ·
+    <a href="https://dapurbusastro.com/artikel/nasi-box-jakarta-barat" target="_blank" rel="noopener">dapurbusastro.com</a>
+  </footer>
+</div>
+
+<div class="bar"><div class="in">
+  <div class="pick" id="pick">Belum ada paket dipilih.</div>
+  <label style="font-size:12.5px;color:var(--mut)">Jumlah box <input id="qty" type="number" min="1" value="200"></label>
+  <button class="wa" id="wa">Kirim via WA</button>
+  <button class="cp" id="cp">Salin</button>
+</div></div>
+<div class="lb" id="lb"><img alt=""></div>
+
+<script>
+const M=q=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q);
+const V=[
+{id:"hendrawan",tier:"besar",name:"Ny. Hendrawan Catering",
+ area:"Tomang, Jakarta Barat",addr:"Jl. Gelong Baru Timur 1 No. 5, Tomang, Jakarta Barat",
+ maps:M("Ny. Hendrawan Catering Jl. Gelong Baru Timur 1 No. 5 Tomang Jakarta Barat"),
+ web:"https://www.nyhendrawan.com/",ig:"nyhendrawancatering",contact:"021-567 1054 · WA 0812-1362-6232",
+ chips:["25+ tahun","Klien perusahaan & instansi","Box 18×18 cm + sendok & tisu"],
+ imgs:["hendrawan-1","hendrawan-2","hendrawan-3"],cap:"Foto nasi box dari situs Ny. Hendrawan (contoh tampilan, isi bisa beda per set).",
+ note:"Pesan H-7, konfirmasi ulang by phone H-1.",
+ pk:[["Set H",39000,"Nasi putih, terong cabe, rendang ayam, empal daging, perkedel, kerupuk"],
+     ["Set A",40000,"Nasi putih, sambal goreng buncis kentang, ayam goreng, telor cabe, empal daging, kerupuk"],
+     ["Set E",40000,"Nasi putih, bakso sarang burung, ayam goreng, sambal goreng buncis kentang, telor cabe, kerupuk"],
+     ["Set G",41000,"Nasi putih, gudeg nangka, telor gudeg, opor ayam, krecek, kerupuk + sambal"],
+     ["Set B",42000,"Nasi putih, asem-asem jagung muda, ayam panggang kecap, udang balado, kering tempe, kerupuk"],
+     ["Set I",42000,"Nasi putih, sambal goreng buncis kentang, ayam woku, empal daging, bakmi goreng, kerupuk"],
+     ["Set F",43000,"Nasi kuning, sambal goreng buncis kentang, ayam goreng, empal daging, telor cabe, kering tempe, kerupuk + sambal"],
+     ["Set D",46000,"Nasi putih, bakso sarang burung, rollade, dendeng balado, udang goreng tepung, kerupuk"]]},
+{id:"primasari",tier:"besar",name:"Primasari Catering",
+ area:"Tomang, Jakarta Barat",addr:"Jl. Mandala Raya No. 24, Tomang, Jakarta Barat 11480",
+ maps:M("Primasari Catering Jl. Mandala Raya No.24 Tomang Jakarta Barat 11480"),
+ web:"https://www.primasaricatering.co.id/",ig:"primasaricateringservices",contact:"(021) 566-6469 · WA 0852-2195-7823",
+ chips:["Spesialis acara kantor","Training & meeting"],
+ imgs:["primasari-1","primasari-2","primasari-3"],cap:"Nasi Ayam Bakar, Nasi Rames Ayam, Nasi Gudeg (situs Primasari).",
+ note:"Harga Rp38rb tercantum di artikel situs mereka tahun 2019, jadi perlu penawaran harga terbaru. Menu lain di situs: Nasi Rames Ayam/Tuna, Nasi Gudeg, Nasi Ayam Bakar.",
+ pk:[["Paket Nasi Box Ayam Bakar",38000,"Nasi putih, ayam bakar kecap, sambal goreng hati, udang cah buncis jagung muda, perkedel jagung, kerupuk, sambal, lalap, pisang, air mineral"]]},
+{id:"dpawon",tier:"besar",name:"Dpawon Catering",
+ area:"Kapuk, Cengkareng, Jakarta Barat",addr:"Jl. Jati Raya No. 23, Kapuk, Cengkareng, Jakarta Barat 11730",
+ maps:M("Dpawon Catering Jl. Jati Raya No. 23 Kapuk Cengkareng Jakarta Barat 11730"),
+ web:"https://www.dpawoncatering.com/",ig:null,contact:"(021) 543-93-243 · WA 0821-1319-3570",
+ chips:["Sejak 2012","Katering kantor & pabrik","Min. 30 box"],
+ imgs:["dpawon-1","dpawon-2"],cap:"Contoh pesanan nasi box dari situs Dpawon.",
+ note:"Semua paket sudah termasuk nasi putih, kerupuk udang, dan pisang. Belum termasuk minuman & ongkir. Konfirmasi min. 2 hari sebelumnya, DP 50%.",
+ pk:[["Paket A",27500,"Ayam, lauk nabati, sayur"],["Paket B",29000,"Ayam, telur, sayur"],
+     ["Paket C",30500,"Daging sapi, lauk nabati, sayur"],["Paket D",32000,"Daging sapi, telur, sayur"],
+     ["Paket E",35000,"Daging sapi, telur, lauk nabati, sayur"],["Paket F",37500,"Daging sapi, ayam/ikan/udang, sayur"],
+     ["Paket G",40500,"Daging sapi, ayam/ikan/udang, lauk nabati, sayur"],["Paket H",45000,"Daging sapi, ayam/ikan/udang, telur, lauk nabati, sayur"],
+     ["Paket I",54500,"Daging sapi, ayam, ikan/udang, telur, lauk nabati, sayur"]]},
+{id:"bebek",tier:"sedang",name:"Bebek Dower Nasi Box",
+ area:"Antar ke Jakarta Barat",addr:"Resto Bebek Dower, Lebak Bulus, Jakarta Selatan (dapur)",
+ maps:"https://maps.app.goo.gl/ujxUwwD3PmpibUZBA",
+ web:"https://nasibox.bebekdower.com/nasi-kotak-jakarta-barat.html",ig:null,contact:"WA 0811-9201-305",
+ chips:["Gratis antar mobil >50 box","Spesialis bebek & ayam"],
+ imgs:["bebek-1","bebek-2","bebek-3"],cap:"Nasi Kuning Special, Bebek Goreng Hemat, Ayam Goreng Madura (situs Bebek Dower).",
+ note:"Penawaran resmi mulai 20 pax, DP 50%.",
+ pk:[["Nasi Kotak Ayam Goreng + Tahu Tempe + Oseng Buncis",25000,"Nasi, 1/8 ayam goreng, oseng buncis, tahu, tempe, sambal"],
+     ["Ayam Goreng Bumbu Madura",25000,"Nasi box ayam goreng bumbu Madura"],
+     ["Nasi Kebuli Ayam Goreng",27000,"Nasi kebuli dengan ayam goreng"],
+     ["Nasi Kuning Special Komplit",32000,"Nasi kuning, 1/8 ayam goreng, telur balado, orek tempe, sambal terasi, lalap"],
+     ["Bebek Goreng Hemat Sambal Dower",33000,"Bebek goreng, tahu tempe bacem, sambal Dower"],
+     ["Bebek Goreng 1/4 + Oseng Buncis",38000,"1/4 bebek goreng, tahu, tempe, oseng buncis"]]},
+{id:"nusaloca",tier:"sedang",name:"Nusaloca Catering",
+ area:"Cipondoh, Tangerang (dekat Jakbar)",addr:"Gondrong, Cipondoh, Kota Tangerang",
+ maps:"https://maps.app.goo.gl/jEmDL6mDiJfDhn4D7",
+ web:"https://nusaloca.com/",ig:"nusaloca",contact:"WA 0858-8321-9650",
+ chips:["Direkomendasikan di Threads","Min. 10 pax","Antar se-Jabodetabek"],
+ imgs:["nusa-1","nusa-2","nusa-3"],cap:"Bento Box Favorit, Meal Deals, Lunch Deals (situs Nusaloca).",
+ note:"Harga dari listing Pumasera (sudah termasuk pajak & service, ongkir terpisah). Ada juga bento, besek, tumpeng mini.",
+ pk:[["Happy Deal (A–F)",29000,"Contoh paket A: nasi, ayam krispi asam manis, mie goreng, kerupuk, air mineral"],
+     ["Meal Deals (A–G)",33500,"Contoh paket D: nasi, ayam teriyaki, mie balap, sapo tahu, air mineral. Rp33.500–35.800"]]},
+{id:"thyme",tier:"sedang",name:"Thymediner",
+ area:"Jakarta Barat & sekitar",addr:"Jakarta Barat",
+ maps:M("Thymediner catering Jakarta Barat"),
+ web:"https://thymediner.id/menus-catering/",ig:"thymediner",contact:"WA 0817-0621-123",
+ chips:["Premium","Sudah termasuk minuman","Pesan H-7"],
+ imgs:["thyme-1","thyme-2","thyme-3"],cap:"Ekspres 1, Ekspres 2, Ayam Rendang (situs Thymediner).",
+ note:"Order 50+ box lewat WA. Ongkir gratis tergantung area & jumlah.",
+ pk:[["Ekspres 2",50000,"Nasi, dori sambal matah, 1/2 telur balado, tumis daun pepaya, sambal, kerupuk, Cleo"],
+     ["Ayam Rendang",55000,"Nasi, ayam rendang, tempe bacem, orek tempe, buncis-wortel-bakso, sambal, Cleo"],
+     ["Ekspres 1",65000,"Nasi, ayam goreng kalasan, empal suwir sambal hijau, orek tempe, buncis-wortel-bakso, asinan buah, sambal, kerupuk, Cleo"]]},
+{id:"busastro",tier:"sedang",name:"Dapur Bu Sastro",
+ area:"Antar se-Jabodetabek (dapur di Depok)",addr:"Graha Sastro, Jl. Pramuka Raya No. 49, Pancoran Mas, Depok",
+ maps:M("Dapur Bu Sastro Graha Sastro Jl. Pramuka Raya No. 49 Pancoran Mas Depok"),
+ web:"https://dapurbusastro.com/artikel/nasi-box-jakarta-barat",ig:"dapurbusastroofficial",contact:"WA 0812-100-127",
+ chips:["Siap 2 jam","Tanpa minimal order"],
+ imgs:["busastro-1","busastro-2","busastro-3"],cap:"Nasi Box Liwet, Nasi Besek Kinanti, Paket Luxury Laksmi (situs Dapur Bu Sastro).",
+ note:"Ketiga paket diberi label 'Paling Laku' oleh vendornya sendiri.",
+ pk:[["Nasi Box Liwet",45909,"Nasi liwet teri Medan, ayam goreng serai, kering tempe kacang, telur balado, mie goreng, timun, sambal terasi",1],
+     ["Nasi Besek Kinanti",46347,"Nasi kuning, ayam goreng serai, sayur, kering tempe kacang, telur dadar iris, timun, sambal terasi",1],
+     ["Paket Luxury Laksmi",89878,"Nasi bakar, ayam suwir Pasundan, sayur, kentang, tempe & tahu bacem, sambal terasi, puding, minum, jeruk",1]]}
+];
+const rp=n=>"Rp"+n.toLocaleString("id-ID");
+const list=document.getElementById("list");
+let sel=JSON.parse(localStorage.getItem("nk200")||"null");
+function qty(){return Math.max(1,+document.getElementById("qty").value||200)}
+function render(f){
+  list.innerHTML="";
+  [["besar","Vendor besar","Katering lama dengan dapur di Jakarta Barat, biasa pegang pesanan kantor dan instansi."],
+   ["sedang","Vendor menengah","Lebih fleksibel, menu lebih variatif, antar ke Jakarta Barat."]].forEach(([t,h,s])=>{
+    const vs=V.filter(v=>v.tier===t&&(f==="all"||f===t||(f==="hemat"&&v.pk.some(p=>p[1]<35000))));
+    if(!vs.length)return;
+    list.insertAdjacentHTML("beforeend",`<h2>${h}</h2><div class="sub">${s}</div>`);
+    vs.forEach(v=>{
+      const pks=v.pk.filter(p=>f!=="hemat"||p[1]<35000);
+      const el=document.createElement("div");el.className="v";el.id="v-"+v.id;
+      el.innerHTML=`<div class="gal"><div class="main"><img src="img/${v.imgs[0]}.jpg" alt="${v.name}"><span class="badge">${v.area}</span></div>
+        <div class="thumbs">${v.imgs.map((i,k)=>`<img src="img/${i}.jpg" class="${k?"":"on"}" alt="">`).join("")}</div><div class="cap">${v.cap}</div></div>
+        <div class="info"><h3>${v.name}</h3>
+        <div class="meta"><b>Alamat:</b> ${v.addr}<br><b>Kontak:</b> ${v.contact}${v.ig?` · IG @${v.ig}`:""}</div>
+        <div class="chips">${v.chips.map((c,i)=>`<span class="chip ${i===0&&v.tier==="besar"?"g":""}">${c}</span>`).join("")}</div>
+        <div class="links"><a class="maps" href="${v.maps}" target="_blank" rel="noopener">📍 Google Maps</a><a href="${v.web}" target="_blank" rel="noopener">Situs / menu</a>${v.ig?`<a href="https://www.instagram.com/${v.ig}/" target="_blank" rel="noopener">Instagram</a>`:""}</div>
+        <div class="pk">${pks.map(p=>`<div class="p" data-v="${v.id}" data-p="${p[0]}"><div class="n">${p[0]}${p[3]?'<span class="bs">PALING LAKU</span>':""}</div><div class="pr">${rp(p[1])}<span style="font-size:11px;font-weight:500;color:var(--mut)">/box</span></div><div class="d">${p[2]}</div><div class="t">${rp(p[1]*qty())} / ${qty()} box</div></div>`).join("")}</div>
+        <div class="note">${v.note}</div></div>`;
+      list.appendChild(el);
+    });
+  });
+  list.querySelectorAll(".thumbs img").forEach(t=>t.onclick=()=>{const g=t.closest(".gal");g.querySelector(".main img").src=t.src;g.querySelectorAll(".thumbs img").forEach(x=>x.classList.toggle("on",x===t))});
+  list.querySelectorAll(".main").forEach(m=>m.onclick=()=>{lb.querySelector("img").src=m.querySelector("img").src;lb.classList.add("on")});
+  list.querySelectorAll(".p").forEach(p=>p.onclick=()=>{sel={v:p.dataset.v,p:p.dataset.p};localStorage.setItem("nk200",JSON.stringify(sel));paint()});
+  paint();
+}
+function cur(){if(!sel)return null;const v=V.find(x=>x.id===sel.v);const p=v&&v.pk.find(x=>x[0]===sel.p);return p?{v,p}:null}
+function msg(){const c=cur();if(!c)return"";return `Pilihan nasi kotak:\n${c.v.name} – ${c.p[0]}\n${rp(c.p[1])}/box × ${qty()} box = ${rp(c.p[1]*qty())} (estimasi)\nIsi: ${c.p[2]}`}
+function paint(){
+  document.querySelectorAll(".p").forEach(p=>p.classList.toggle("sel",!!sel&&p.dataset.v===sel.v&&p.dataset.p===sel.p));
+  document.querySelectorAll(".v").forEach(v=>v.classList.toggle("sel",!!sel&&v.id==="v-"+sel.v));
+  document.querySelectorAll(".p .t").forEach(t=>{const p=t.closest(".p");const v=V.find(x=>x.id===p.dataset.v);const k=v.pk.find(x=>x[0]===p.dataset.p);t.textContent=rp(k[1]*qty())+" / "+qty()+" box"});
+  const c=cur();
+  document.getElementById("pick").innerHTML=c?`Pilihan: <b>${c.v.name} – ${c.p[0]}</b><br>${rp(c.p[1])}/box × ${qty()} = <b>${rp(c.p[1]*qty())}</b> (estimasi)`:"Belum ada paket dipilih. Klik salah satu paket di atas.";
+}
+const lb=document.getElementById("lb");lb.onclick=()=>lb.classList.remove("on");
+document.getElementById("qty").oninput=paint;
+document.getElementById("wa").onclick=()=>{if(!cur())return alert("Pilih satu paket dulu ya.");window.open("https://wa.me/?text="+encodeURIComponent(msg()),"_blank")};
+document.getElementById("cp").onclick=async()=>{if(!cur())return alert("Pilih satu paket dulu ya.");await navigator.clipboard.writeText(msg());const b=document.getElementById("cp");b.textContent="Tersalin ✓";setTimeout(()=>b.textContent="Salin",1500)};
+document.querySelectorAll("#filters button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#filters button").forEach(x=>x.classList.toggle("on",x===b));render(b.dataset.f)});
+render("all");
+</script>
+</body>
+</html>
